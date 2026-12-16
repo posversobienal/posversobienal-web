@@ -17,7 +17,6 @@ contenido: |
   - <i class="h">bratfisch_miriam</i> {{ per('bratfisch_miriam', urlhash='#p=26') }} <small class="text-secondary mx-2">(BRASIL)</small>
   - <i class="h">bruscky_yuri</i> {{ per('bruscky_yuri', urlhash='#p=26') }} <small class="text-secondary mx-2">(BRASIL)</small>
   - <i class="h">buitron_virginia</i> {{ per('buitron_virginia', urlhash='#p=26') }} <small class="text-secondary mx-2">(ARGENTINA)</small>
-  - <i class="h">cantera_ana_laura</i> {{ per('cantera_ana_laura', urlhash='#p=26') }} <small class="text-secondary mx-2">(ARGENTINA)</small>
   - <i class="h">caro_antonio</i> {{ per('caro_antonio', urlhash='#p=26') }} <small class="text-secondary mx-2">(COLOMBIA)</small>
   - <i class="h">ciullini_le_forbici_di_manitu</i> {{ per('ciullini_le_forbici_di_manitu', urlhash='#p=26') }} <small class="text-secondary mx-2">(ITALIA)</small>
   - <i class="h">dardot_marila</i> {{ per('dardot_marila', urlhash='#p=26') }} <small class="text-secondary mx-2">(BRASIL)</small>

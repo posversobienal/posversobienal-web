@@ -10,6 +10,7 @@
     - {titulo: 'Sedes', url: '/pag/sedes_2026/'}
     - {titulo: 'Programa', url: '/pag/programa_2026/'}
     - {titulo: 'Exhibiciones', url: '/pag/exhibiciones_2026/'}
+    - {titulo: 'Festival de Radioarte 2026', url: '/perm/2026_festival_radioarte/'}
 
 - titulo: 'ARTISTAS'
   url: ''
@@ -27,11 +28,11 @@
     - {titulo: 'Publicaciones', url: '/pag/publicaciones/'}
     - {titulo: 'Videos', url: '/pag/videos/'}
 
-- titulo: 'RADIO'
-  url: ''
-  submenu:
-    - {titulo: 'ESCUCHAR', url: '/perm/radio/'}
-    - {titulo: 'Festival de Radioarte 2026', url: '/perm/2026_festival_radioarte/'}
+#- titulo: 'RADIO'
+#  url: ''
+#  submenu:
+#    - {titulo: 'ESCUCHAR', url: '/perm/radio/'}
+#    - {titulo: 'Festival de Radioarte 2026', url: '/perm/2026_festival_radioarte/'}
 
 - titulo: 'EDICIONES ANTERIORES'
   url: ''

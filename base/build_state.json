@@ -1,1360 +1,1356 @@
 {
   "data": {
     "./datos/personas/montenegro_ana__e.yml": {
-      "hash": "e4c979218b0995f1588c9e85f2359acd",
+      "hash": "6a896a040ad9ebd054267473077a547e",
       "output": "../docs/per/montenegro_ana__e/index.html"
     },
     "./datos/personas/macheratti_carlos_alberto__e.yml": {
-      "hash": "b51cea2f687f03a7467dc7e802e7117a",
+      "hash": "464a67e1a5a5848d5de94dc9c26d8d48",
       "output": "../docs/per/macheratti_carlos_alberto__e/index.html"
     },
     "./datos/personas/peterlini_patrizio.yml": {
-      "hash": "386689ef9868e55a69b24d7f95263464",
+      "hash": "3c9a751411392ab47765eb71ab2a1942",
       "output": "../docs/per/peterlini_patrizio/index.html"
     },
     "./datos/personas/bruscky_yuri__c.yml": {
-      "hash": "3b1a2d2bc01081071ea018e50c765d36",
+      "hash": "4127b9bbf3d87851e4d74cdc2b70bb27",
       "output": "../docs/per/bruscky_yuri__c/index.html"
     },
     "./datos/personas/pozo_luciano__e.yml": {
-      "hash": "7af5d9f15dfe061a58db09dddd4a3172",
+      "hash": "6269fdcb3e311d565fdc4d813e66d078",
       "output": "../docs/per/pozo_luciano__e/index.html"
     },
     "./datos/personas/de_gracia_silvio__e.yml": {
-      "hash": "09106feb687b97ccf26036f383be8e52",
+      "hash": "56238b41f4cface13f3051bacaeedcc8",
       "output": "../docs/per/de_gracia_silvio__e/index.html"
     },
     "./datos/personas/sanchez_goldar_soledad__c.yml": {
-      "hash": "86dea519d0d985e136ed1cba618db826",
+      "hash": "51bf98d7f2359ec1a2ac618c07488c9c",
       "output": "../docs/per/sanchez_goldar_soledad__c/index.html"
     },
     "./datos/personas/archivo_romero_por_venir.yml": {
-      "hash": "ef3f5dda4e4a0bbb5bbca6c27ab6ed0a",
+      "hash": "f2bad1ca3364daf7f4fa4e980bd6430c",
       "output": "../docs/per/archivo_romero_por_venir/index.html"
     },
     "./datos/personas/pazos_luis.yml": {
-      "hash": "9e85c925a7acb7010c7cfa8e3533ea75",
+      "hash": "3ba5ee6c02715a29201c57b74e8b7664",
       "output": "../docs/per/pazos_luis/index.html"
     },
     "./datos/personas/pineda_fernando__e.yml": {
-      "hash": "dc2115219d008656ce4fdeea8ebed514",
+      "hash": "45506adf4565698dcaaf064768eee194",
       "output": "../docs/per/pineda_fernando__e/index.html"
     },
     "./datos/personas/arno_alessandra__c.yml": {
-      "hash": "dff9678d7e8a62aa86c19b030cba1989",
+      "hash": "88c32bcf1ca5232be61c1de2f92d07e2",
       "output": "../docs/per/arno_alessandra__c/index.html"
     },
     "./datos/personas/montenegro_ana__c.yml": {
-      "hash": "091a46477c58c393886e772151e2967c",
+      "hash": "c4516df9deedcfb00f19e9ebfdda3fc9",
       "output": "../docs/per/montenegro_ana__c/index.html"
     },
     "./datos/personas/aguilar_gonzalo.yml": {
-      "hash": "4bc28e73794fbff92477b8f4aecbe07e",
+      "hash": "263ac616bfa2f90e8b3a4db537acac2e",
       "output": "../docs/per/aguilar_gonzalo/index.html"
     },
     "./datos/personas/silberleib_natalia.yml": {
-      "hash": "0e1469aa40609990139ba899d98db0f3",
+      "hash": "f22a90976eaeec96ab870e33dc09b1b3",
       "output": "../docs/per/silberleib_natalia/index.html"
     },
     "./datos/personas/docks__c.yml": {
-      "hash": "53e9c8835c4f54aff367fce44664449b",
+      "hash": "8f21a9eb506235b8475977da6f5de886",
       "output": "../docs/per/docks__c/index.html"
     },
     "./datos/personas/kozak_claudia.yml": {
-      "hash": "26654bcc6de9064d704440a0f384b525",
+      "hash": "49352be00a49de8dd35bc7dcf67307d7",
       "output": "../docs/per/kozak_claudia/index.html"
     },
     "./datos/personas/farias_oscar__c.yml": {
-      "hash": "2273dad29b62bce396fd7d0da2294d8f",
+      "hash": "e7b42b78e11fba8763ad5afdf21eaea6",
       "output": "../docs/per/farias_oscar__c/index.html"
     },
     "./datos/personas/catolino_hugo.yml": {
-      "hash": "49cbf23ca8d9745a834f8b44d86515e1",
+      "hash": "977ad6a315cb925b92bdbfbdf8d738ab",
       "output": "../docs/per/catolino_hugo/index.html"
     },
     "./datos/personas/kozak_claudia__c.yml": {
-      "hash": "a2eb6a3b6170ccd8e0ea4f247834df96",
+      "hash": "c16a0266009e74220b03bdb61e653808",
       "output": "../docs/per/kozak_claudia__c/index.html"
     },
     "./datos/personas/giglietti_natalia.yml": {
-      "hash": "29d039e3a83561089c8fcfb95437f9d3",
+      "hash": "4a8487e8818f7d3cbd193b1ce6159802",
       "output": "../docs/per/giglietti_natalia/index.html"
     },
     "./datos/personas/wyskiel_dagmara.yml": {
-      "hash": "99569a0336a06929a153c87cc29ae072",
+      "hash": "27f3bc5968708cec5c1b9bc7eadb780e",
       "output": "../docs/per/wyskiel_dagmara/index.html"
     },
     "./datos/personas/florido_marisa.yml": {
-      "hash": "0611a5fb47a434936a465e05b434d08e",
+      "hash": "d7ff17dbf8c52b85722386a38c8b172f",
       "output": "../docs/per/florido_marisa/index.html"
     },
     "./datos/personas/de_gracia_silvio__c.yml": {
-      "hash": "e15cbb2adf54a7ed9057d45cf6fea546",
+      "hash": "f83149245fe7ae6e44e2d9698c35ccee",
       "output": "../docs/per/de_gracia_silvio__c/index.html"
     },
     "./datos/personas/civalero_julieta__e.yml": {
-      "hash": "90cbd57cec52c7a8debaa6a909ecf23e",
+      "hash": "61cd41d632673810060f862a23a13c26",
       "output": "../docs/per/civalero_julieta__e/index.html"
     },
     "./datos/personas/martinez_gabs__e.yml": {
-      "hash": "c2e02d83f5c794e19e3148a6a8ffe399",
+      "hash": "ada52a3b78c193c5cea699fd3a474ec7",
       "output": "../docs/per/martinez_gabs__e/index.html"
     },
     "./datos/personas/perez_raventos_guillermo__e.yml": {
-      "hash": "ea9cfd452c1928e09f0f2ee04a99c31e",
+      "hash": "1999461394c3c4a57a5fbb89f14cb153",
       "output": "../docs/per/perez_raventos_guillermo__e/index.html"
     },
     "./datos/personas/torres_roberto__e.yml": {
-      "hash": "1e191332019a10f2f28e49575083f081",
+      "hash": "ff8a8bddd3b67e2d2de0bd9b8a18198b",
       "output": "../docs/per/torres_roberto__e/index.html"
     },
     "./datos/personas/hurtado_michael__c.yml": {
-      "hash": "acaba30c03b268132663cdf1e4b6ad80",
+      "hash": "c1b016f70301baa5925a17e667c7d91d",
       "output": "../docs/per/hurtado_michael__c/index.html"
     },
     "./datos/personas/pianowski_fabiane.yml": {
-      "hash": "c4f2c3d474e966ace818cdc224987706",
+      "hash": "c400c6560a2ada2dfa5b3bd548815d58",
       "output": "../docs/per/pianowski_fabiane/index.html"
     },
     "./datos/personas/hurtado_michael__t.yml": {
-      "hash": "0d29a69e9e505d858d0b02058f7b6cea",
+      "hash": "5a17757405dba89599a78215e086a916",
       "output": "../docs/per/hurtado_michael__t/index.html"
     },
     "./datos/artistas/mancioli_maurizio.yml": {
-      "hash": "c0bd47b12fe652537166e3ef0902a730",
+      "hash": "f788542caa9c5c45b35991cdc9bd39fb",
       "output": "../docs/per/mancioli_maurizio/index.html"
     },
     "./datos/artistas/melero_diego.yml": {
-      "hash": "a85860636ae2fa57f60053b8d0e51773",
+      "hash": "1c9168bc8d1981a797facacdcda0091d",
       "output": "../docs/per/melero_diego/index.html"
     },
     "./datos/artistas/calleja_j_m.yml": {
-      "hash": "1eb9350cc9aa0d82fcea7f9702e21635",
+      "hash": "d15e190677117948b5f5acf78f592b6b",
       "output": "../docs/per/calleja_j_m/index.html"
     },
     "./datos/artistas/martinez_luciana.yml": {
-      "hash": "e203cb1478badec7ebda0cc8b8fbc34f",
+      "hash": "e18f75046e79da81e2d3cc8c2c51c1b4",
       "output": "../docs/per/martinez_luciana/index.html"
     },
     "./datos/artistas/calasans_denise.yml": {
-      "hash": "58a28f701b7a02dc4d4a97ff107d8c67",
+      "hash": "3183a80dd9b5adcad280a86561042c10",
       "output": "../docs/per/calasans_denise/index.html"
     },
     "./datos/artistas/sarobe_daniel.yml": {
-      "hash": "e2d6b97a06d637057de4161eec92e3d3",
+      "hash": "ffa9e93e5c0cb6775462d1e1059c35ab",
       "output": "../docs/per/sarobe_daniel/index.html"
     },
     "./datos/artistas/doberti_paula.yml": {
-      "hash": "e7c743119c3f11e90ee5bbec8c95eb32",
+      "hash": "ed29bd404feb469f3345a1e015bc2d9a",
       "output": "../docs/per/doberti_paula/index.html"
     },
     "./datos/artistas/de_marchi_cristiana.yml": {
-      "hash": "ff2a0b2e233b83390f429daa2103c952",
+      "hash": "8a838f753d669740b75653f6dc580a69",
       "output": "../docs/per/de_marchi_cristiana/index.html"
     },
     "./datos/artistas/hygino_andrea.yml": {
-      "hash": "5cab273681d98e328d2ad8aa9b915b8d",
+      "hash": "578a11d7fbd3012d9703905a1d50acba",
       "output": "../docs/per/hygino_andrea/index.html"
     },
     "./datos/artistas/marini_elena.yml": {
-      "hash": "60d632738f1018630d75512bbb0bc80c",
+      "hash": "80d9a184423b3fe0c14c8fb96898bfd2",
       "output": "../docs/per/marini_elena/index.html"
     },
     "./datos/artistas/fierens_luc.yml": {
-      "hash": "c4b3d79c8ba9c41222518871cb61c12e",
+      "hash": "d2bbda43e82c52efb47bfb69505219de",
       "output": "../docs/per/fierens_luc/index.html"
     },
     "./datos/artistas/marin_matilde.yml": {
-      "hash": "1eed05db88a2a2213a9e23e101aa1972",
+      "hash": "5ff75c3fe790b22a97e45009ab1d6455",
       "output": "../docs/per/marin_matilde/index.html"
     },
     "./datos/artistas/fuertes_rosana.yml": {
-      "hash": "2ef9318cfe6289c3f038866ef48f201a",
+      "hash": "b2c4b46dd1b5145770870339f7759331",
       "output": "../docs/per/fuertes_rosana/index.html"
     },
     "./datos/artistas/koenig_maia.yml": {
-      "hash": "ed19bdb4dc3672d489a93a2c50d26287",
+      "hash": "e33fc003645da543454326eeb1475c64",
       "output": "../docs/per/koenig_maia/index.html"
     },
     "./datos/artistas/abreu_javier.yml": {
-      "hash": "a825101ff8db0e5be65274aed86fb2c9",
+      "hash": "b0beae9f60ec1e2e808f49061693f673",
       "output": "../docs/per/abreu_javier/index.html"
     },
     "./datos/artistas/sukorski_wilson.yml": {
-      "hash": "89ddd7eed1da1aa1b6b3de28176418e6",
+      "hash": "acc5e1187a131ca562f68259b62d45c0",
       "output": "../docs/per/sukorski_wilson/index.html"
     },
     "./datos/artistas/chiesa_mariana.yml": {
-      "hash": "03d65cf67b9a156c75d15462c30c6463",
+      "hash": "2e3e87d56593f90a8f4720133d90aab0",
       "output": "../docs/per/chiesa_mariana/index.html"
     },
     "./datos/artistas/ramirez_kobra_carlos.yml": {
-      "hash": "f2c8deac9da1af2e0a931c8a2e60ba29",
+      "hash": "6d2d89830e227ce6cfbda52757b8e65f",
       "output": "../docs/per/ramirez_kobra_carlos/index.html"
     },
     "./datos/artistas/derdyk_edith.yml": {
-      "hash": "efab540b79400908c0f953822a07b393",
+      "hash": "d7a83adbba938350dc574a836c70f8c4",
       "output": "../docs/per/derdyk_edith/index.html"
     },
     "./datos/artistas/zanela_augusto.yml": {
-      "hash": "71af51b1fdbc0a8ad8a91f4f29b74d09",
+      "hash": "d93e128f9ecfce3ad4c91b99e2f876ec",
       "output": "../docs/per/zanela_augusto/index.html"
     },
     "./datos/artistas/blonk_jaap.yml": {
-      "hash": "db039662a68e025fe5d9683aa9c6ed57",
+      "hash": "273a1fe4ec29918e0d20ecb03b5f5f6f",
       "output": "../docs/per/blonk_jaap/index.html"
     },
     "./datos/artistas/d_barros_tchello.yml": {
-      "hash": "c5c6910d63c41af949f290b317eb45dd",
+      "hash": "b82cd717c1fcfddce4cb7be8ab401dbb",
       "output": "../docs/per/d_barros_tchello/index.html"
     },
     "./datos/artistas/gravino_rosa.yml": {
-      "hash": "5585762a28cc0dbb6caa1ad38b0a03e8",
+      "hash": "e660084998ac89d6504f58996f6349bb",
       "output": "../docs/per/gravino_rosa/index.html"
     },
     "./datos/artistas/ramos_exequiel.yml": {
-      "hash": "d4d204bcede8a9d1190eba561aa4bc5b",
+      "hash": "ec6766fc7c6374e6737b79633e273102",
       "output": "../docs/per/ramos_exequiel/index.html"
     },
     "./datos/artistas/papi_maria.yml": {
-      "hash": "b5fde4cd343ad4e33da3218475adbb13",
+      "hash": "aef064c6cf5e2002553f9833beb15c80",
       "output": "../docs/per/papi_maria/index.html"
     },
     "./datos/artistas/perez_raventos_guillermo.yml": {
-      "hash": "7eeeda32c56f1f9d0eafbf5a0c7bdee2",
+      "hash": "a9ac0017ea04995799a833a2cdb50d8c",
       "output": "../docs/per/perez_raventos_guillermo/index.html"
     },
     "./datos/artistas/fatmi_mounir.yml": {
-      "hash": "393608fbfe558c2e74949a08e0f4faff",
+      "hash": "75e9819d0ad4f4344f9fbe0cb8227227",
       "output": "../docs/per/fatmi_mounir/index.html"
     },
     "./datos/artistas/bresciani_rafael.yml": {
-      "hash": "7e68fb7ac3aa0d22c2a41eeb3e20ec53",
+      "hash": "7f995cb1eb342f39979aecdda5045902",
       "output": "../docs/per/bresciani_rafael/index.html"
     },
     "./datos/artistas/mata_rodolfo.yml": {
-      "hash": "580141efd6e873605c99f41280cb29c0",
+      "hash": "57c2137374942075bd7d79bad70993ef",
       "output": "../docs/per/mata_rodolfo/index.html"
     },
     "./datos/artistas/padin_clemente.yml": {
-      "hash": "40a1101aa2829bb858f1e05141ed7e68",
+      "hash": "4a498ac4c02e58507021f8877d1e2cfd",
       "output": "../docs/per/padin_clemente/index.html"
     },
     "./datos/artistas/ribeiro_joyce.yml": {
-      "hash": "fa4e1ca3be928a3419bab3e27349d85f",
+      "hash": "7f18cf44acbe4cc37ffcb3a868e86867",
       "output": "../docs/per/ribeiro_joyce/index.html"
     },
     "./datos/artistas/szabo_saulo.yml": {
-      "hash": "4f2477dac2a0de5d9fc47b6f85fbd64f",
+      "hash": "9f7ca9f93c7f68619d8baff3b76b30d5",
       "output": "../docs/per/szabo_saulo/index.html"
     },
     "./datos/artistas/bruscky_paulo.yml": {
-      "hash": "3b268d2b061646386410dd6503305f4c",
+      "hash": "712f05da8f4d0734ea21c373b9c97c98",
       "output": "../docs/per/bruscky_paulo/index.html"
     },
     "./datos/artistas/bericat_pedro.yml": {
-      "hash": "c8e87ac731e35ab870ecc29e7289e0ef",
+      "hash": "2368a2608ca0be1cc4882adc2c384d1e",
       "output": "../docs/per/bericat_pedro/index.html"
     },
     "./datos/artistas/paesani_romina.yml": {
-      "hash": "7cd9bc809a94c3aaaa606c6d35b21cb9",
+      "hash": "46386b0d9f8c38bd778ba9d9b96921d3",
       "output": "../docs/per/paesani_romina/index.html"
     },
     "./datos/artistas/dardot_marila.yml": {
-      "hash": "d57e9eaaf6140c34c673e6d417ce8468",
+      "hash": "2b31a6028e3e6e21acb27fd72ca3f9ef",
       "output": "../docs/per/dardot_marila/index.html"
     },
     "./datos/artistas/del_rio_claudia.yml": {
-      "hash": "586e1048d26731c7748544855c2998b2",
+      "hash": "ca943cd952b90333161d86a0ecea6f4e",
       "output": "../docs/per/del_rio_claudia/index.html"
     },
     "./datos/artistas/bruscky_yuri.yml": {
-      "hash": "bd58342e23d7fd2290f4a8358ea307c9",
+      "hash": "db160fba989d29c976728e8086ac31e4",
       "output": "../docs/per/bruscky_yuri/index.html"
     },
     "./datos/artistas/olbrich_jurgen_o.yml": {
-      "hash": "fc1b8c56769fc9b641f7aff21d8a86a3",
+      "hash": "7cb81e57847c6020822ca05d41318296",
       "output": "../docs/per/olbrich_jurgen_o/index.html"
     },
     "./datos/artistas/rivas_silvia.yml": {
-      "hash": "84e97f01b1a6201fdbb4c05e56ba867c",
+      "hash": "596b3628ea12662cb77ac9b3be581922",
       "output": "../docs/per/rivas_silvia/index.html"
     },
     "./datos/artistas/destemple_ferran.yml": {
-      "hash": "12f3af4344ecc56377b962bc7c20dfe0",
+      "hash": "d1c761ab3fd6c34e994ff4cb54a48739",
       "output": "../docs/per/destemple_ferran/index.html"
     },
     "./datos/artistas/gallardo_carlos.yml": {
-      "hash": "485d064fe009b9c421646535f4267ecd",
+      "hash": "1226105e0ce81f62f2b2760cdac79149",
       "output": "../docs/per/gallardo_carlos/index.html"
     },
     "./datos/artistas/astorga_marcela.yml": {
-      "hash": "072948f5a75948f800282bbe6c1bc634",
+      "hash": "45bd36d4adfd2c75f6c1752b1b937cda",
       "output": "../docs/per/astorga_marcela/index.html"
     },
     "./datos/artistas/fenerich_alexandre.yml": {
-      "hash": "cf3c7632d1479a4e757b8b1a355654e0",
+      "hash": "9720b1d1ea03522fd4be669fca2caed5",
       "output": "../docs/per/fenerich_alexandre/index.html"
     },
     "./datos/artistas/robledo_javier.yml": {
-      "hash": "2b76f536d035e734885a925b18f8aaac",
+      "hash": "24c8ac09436b5b3081d4039e369ddd6c",
       "output": "../docs/per/robledo_javier/index.html"
     },
     "./datos/artistas/vaara_roi.yml": {
-      "hash": "a359810bd8ead7913dea51f956c44469",
+      "hash": "0b06f7f942c11d292d2f13160d1f9e57",
       "output": "../docs/per/vaara_roi/index.html"
     },
     "./datos/artistas/demir_diren.yml": {
-      "hash": "522a38a575ba120a19072500c9aab555",
+      "hash": "dd05017d6377d187321185848971b968",
       "output": "../docs/per/demir_diren/index.html"
     },
     "./datos/artistas/pintos_sandra.yml": {
-      "hash": "5971967255fca2610263858b8c04ff8f",
+      "hash": "c7a1111c2c6eece303d7a8db5c354e11",
       "output": "../docs/per/pintos_sandra/index.html"
     },
     "./datos/artistas/liggera_ruben.yml": {
-      "hash": "2dc0932a9fc3d45c451480b9a8ed0351",
+      "hash": "23175cf7bbac3ca4fbaa9c648ff1a295",
       "output": "../docs/per/liggera_ruben/index.html"
     },
     "./datos/artistas/sandoval_rosemberg.yml": {
-      "hash": "776f3be7133069fe5d337c162ecc12ca",
+      "hash": "791b245da17901ebd6f00eb559d1fe4c",
       "output": "../docs/per/sandoval_rosemberg/index.html"
     },
     "./datos/artistas/torviso_silvina.yml": {
-      "hash": "7f1460caae120462342e997a33605460",
+      "hash": "e8f89c97cf202e3f3fd7ae874ae1cb48",
       "output": "../docs/per/torviso_silvina/index.html"
     },
     "./datos/artistas/ulisses_edgar.yml": {
-      "hash": "010a7e18de311100b3923249f48d9cdc",
+      "hash": "2089d78e4524e8c7eeda172d94ff04a5",
       "output": "../docs/per/ulisses_edgar/index.html"
     },
     "./datos/artistas/pujol_duran_jessica.yml": {
-      "hash": "4e71e68289d4abd85bbb71d456c64f3e",
+      "hash": "024c8d7a24248329f48f8453fbbd4c9c",
       "output": "../docs/per/pujol_duran_jessica/index.html"
     },
     "./datos/artistas/pozo_luciano.yml": {
-      "hash": "bb2126e118f162324e773a469f388e13",
+      "hash": "f2fd3093d55e837f5aae90e7343663b6",
       "output": "../docs/per/pozo_luciano/index.html"
     },
     "./datos/artistas/thornton_alejandro.yml": {
-      "hash": "1e1df55c946b5819d16f10f57a94c6e4",
+      "hash": "da44157d2aa2263d1cadff0b4edd63ca",
       "output": "../docs/per/thornton_alejandro/index.html"
     },
     "./datos/artistas/montenegro_ana.yml": {
-      "hash": "dde1215fc06e6e8d2e48b35d4d4de4d1",
+      "hash": "dae3dab2a6fa6902691a93fd3e8773d6",
       "output": "../docs/per/montenegro_ana/index.html"
     },
     "./datos/artistas/pino_juan.yml": {
-      "hash": "b0eeb7a89f63eae46d860513a8c68bd9",
+      "hash": "6f706137ee7b3244d957edb463f377ca",
       "output": "../docs/per/pino_juan/index.html"
     },
     "./datos/artistas/danziger_leila.yml": {
-      "hash": "6ee3abac7122067a1263c1c723d10af9",
+      "hash": "bf50eaa8c05e360502a5575e6cbb688a",
       "output": "../docs/per/danziger_leila/index.html"
     },
     "./datos/artistas/barragan_ro.yml": {
-      "hash": "1b1b38643502ceac6147d4a256b1be80",
+      "hash": "5d07e9ffc49101f061ce28e0d49ec998",
       "output": "../docs/per/barragan_ro/index.html"
     },
     "./datos/artistas/montenegro_fisher.yml": {
-      "hash": "bc222d2356eade4eb30e024914ee89ca",
+      "hash": "f7a872096e74ddbb1f38e54fbccbc9b7",
       "output": "../docs/per/montenegro_fisher/index.html"
     },
     "./datos/artistas/tisselli_eugenio.yml": {
-      "hash": "01ef10ed2e8dbb12e31a94a765610432",
+      "hash": "b8275808a1029f57c93a90a9364baeef",
       "output": "../docs/per/tisselli_eugenio/index.html"
     },
     "./datos/artistas/mancioli_hastings.yml": {
-      "hash": "7172ab55489249d7da92a03eaa2c63bd",
+      "hash": "3e20676f0ebae647a74d3592612fb09e",
       "output": "../docs/per/mancioli_hastings/index.html"
     },
     "./datos/artistas/vaquero_diaz_roma.yml": {
-      "hash": "ee72bc6b57ebb705cfa5563a3a17dbe1",
+      "hash": "f41fc0c7dcd1a0291fe2c0c372da08ab",
       "output": "../docs/per/vaquero_diaz_roma/index.html"
     },
     "./datos/artistas/guzman_mario.yml": {
-      "hash": "db97fc0b1840b1727a68d45ff81c72b7",
+      "hash": "7fcbf796bb07b8bcba56e3bc5dea1632",
       "output": "../docs/per/guzman_mario/index.html"
     },
     "./datos/artistas/mastrandrea_daniela.yml": {
-      "hash": "7d55e0223493bf2cc810ca1c953d999b",
+      "hash": "f988df072c2ccd8935a9607713820570",
       "output": "../docs/per/mastrandrea_daniela/index.html"
     },
     "./datos/artistas/gross_stephan.yml": {
-      "hash": "6491162bb3aebb8af5b1258180ab6d10",
+      "hash": "d7f7a267ea45d5c4cd0d86ed340abe99",
       "output": "../docs/per/gross_stephan/index.html"
     },
     "./datos/artistas/argentieri_hebe.yml": {
-      "hash": "7d526163aa296d0ce51cb835f0bbaeba",
+      "hash": "8f04f41c2881d7593e7613ef64875970",
       "output": "../docs/per/argentieri_hebe/index.html"
     },
     "./datos/artistas/fontana_giovanni.yml": {
-      "hash": "e471891f3cde188fd927af9f13d443ad",
+      "hash": "6888af4e54d8d68952474fc9b05d6c82",
       "output": "../docs/per/fontana_giovanni/index.html"
     },
-    "./datos/artistas/cantera_ana_laura.yml": {
-      "hash": "4386e135b3a130afd1cdbf3726796945",
-      "output": "../docs/per/cantera_ana_laura/index.html"
-    },
     "./datos/artistas/hoehfeld_pia.yml": {
-      "hash": "7edbb7f4cc85be5d9f17aab1a18de978",
+      "hash": "2775948206a2f4d47c3f219eef4857c6",
       "output": "../docs/per/hoehfeld_pia/index.html"
     },
     "./datos/artistas/borao_emmanuel.yml": {
-      "hash": "6d06560b7ba83ebe91d90486a24835e8",
+      "hash": "c9f932347d7ef01684bab3d93a42c8da",
       "output": "../docs/per/borao_emmanuel/index.html"
     },
     "./datos/artistas/forkda.yml": {
-      "hash": "a4f032e59b3c2b6629cd3d054171942a",
+      "hash": "5220c3ac9413241ece6b8d28673e76cf",
       "output": "../docs/per/forkda/index.html"
     },
     "./datos/artistas/radakovic_darija.yml": {
-      "hash": "8fab2bfe931cda4dc91de9451171c957",
+      "hash": "2aee63f0426c455883a57f2276f20684",
       "output": "../docs/per/radakovic_darija/index.html"
     },
     "./datos/artistas/sanchez_goldar_soledad.yml": {
-      "hash": "f95907c2320845b7e99c0af8ab47e867",
+      "hash": "9c8616f8a1f7ad8de1c9ce4e62b549e1",
       "output": "../docs/per/sanchez_goldar_soledad/index.html"
     },
     "./datos/artistas/ferrando_bartolome.yml": {
-      "hash": "fb7f60b09163ea039f2258b0824463bb",
+      "hash": "232fb2309e52ee085532a140b378bce9",
       "output": "../docs/per/ferrando_bartolome/index.html"
     },
     "./datos/artistas/paz_hilda.yml": {
-      "hash": "6723f7483d810fa7dc8c6e5442348b28",
+      "hash": "d4d79752750c9e30e192346fb76908e3",
       "output": "../docs/per/paz_hilda/index.html"
     },
     "./datos/artistas/alberti_diego.yml": {
-      "hash": "4cce5a903c709a3249ddb05d38a57d06",
+      "hash": "1d466b8c4efc4400cfcebc69357fd778",
       "output": "../docs/per/alberti_diego/index.html"
     },
     "./datos/artistas/lobato_gaby.yml": {
-      "hash": "6c66f4bbc5314124029a4efe20ba7d47",
+      "hash": "0c1c3ccf5c193a34b8eb2e943fd7289f",
       "output": "../docs/per/lobato_gaby/index.html"
     },
     "./datos/artistas/de_gracia_silvio.yml": {
-      "hash": "effc5a4f36fbc195891266f2e204f3b3",
+      "hash": "af0826771c268ecf4be848eaf5d1c016",
       "output": "../docs/per/de_gracia_silvio/index.html"
     },
     "./datos/artistas/sarobe_torviso.yml": {
-      "hash": "8c92560f83f3ffb62f5e0b6c4a3b5f89",
+      "hash": "ed737074149d733de97f466bbcb78008",
       "output": "../docs/per/sarobe_torviso/index.html"
     },
     "./datos/artistas/pasinovich_andres.yml": {
-      "hash": "04986ca53b639939f55673bb090d91f3",
+      "hash": "6f964b51fc15379bd8206fdbbbb89efa",
       "output": "../docs/per/pasinovich_andres/index.html"
     },
     "./datos/artistas/italiano_juan_angel.yml": {
-      "hash": "8e095fbf27f3bfde2e868fb48b5dbc45",
+      "hash": "fe434f1c82b3f7e1b13b638df95e49c1",
       "output": "../docs/per/italiano_juan_angel/index.html"
     },
     "./datos/artistas/aruma.yml": {
-      "hash": "5ed630df9495a415ca242d726aafd9da",
+      "hash": "7e13dcb8514b4f7862f4857d63844d10",
       "output": "../docs/per/aruma/index.html"
     },
     "./datos/artistas/restrepo_tulio.yml": {
-      "hash": "c2e7dc6ef63d188b15b1ce86584c2cda",
+      "hash": "bb9be196fc98988d15932fae14f56326",
       "output": "../docs/per/restrepo_tulio/index.html"
     },
     "./datos/artistas/tedesco_sebastian.yml": {
-      "hash": "3ec0ae7f468cc5bf031a862115dc8f5a",
+      "hash": "bb1b6d69fc8a4f483000e2eca31cec79",
       "output": "../docs/per/tedesco_sebastian/index.html"
     },
     "./datos/artistas/zegna_maria.yml": {
-      "hash": "026ae97a780ac36c102ba1ffb16c81f0",
+      "hash": "a3c6d394404a5eb9be22c2e9a509ddc0",
       "output": "../docs/per/zegna_maria/index.html"
     },
     "./datos/artistas/ontiveros_daniel.yml": {
-      "hash": "ac2c449176413d045b1564b3ff067e02",
+      "hash": "d4010f58afacc7e42b680a9efb576173",
       "output": "../docs/per/ontiveros_daniel/index.html"
     },
     "./datos/artistas/di_pascuale_lucas.yml": {
-      "hash": "1d98ea7813fc97dc212313c593b4152b",
+      "hash": "1ac11038b23f46cfef207c84ca95f075",
       "output": "../docs/per/di_pascuale_lucas/index.html"
     },
     "./datos/artistas/ferrarotti_gerardo.yml": {
-      "hash": "1ffe124300a7520dd7ca6f427708a90e",
+      "hash": "37f1170c2f2f155124300d8fdfefd40b",
       "output": "../docs/per/ferrarotti_gerardo/index.html"
     },
     "./datos/artistas/mesz_bruno.yml": {
-      "hash": "016add5da2f5f6afbc54e11e618b9ec8",
+      "hash": "5cbb9e2a04288cee2a6e6814a4200f05",
       "output": "../docs/per/mesz_bruno/index.html"
     },
     "./datos/artistas/mangifesta_claudio.yml": {
-      "hash": "0ced485dc0139fabee5348397b0c8bbf",
+      "hash": "bd1f3c94362a5fed382057b92d0f49c7",
       "output": "../docs/per/mangifesta_claudio/index.html"
     },
     "./datos/artistas/laufer_milton.yml": {
-      "hash": "816eb35720aa462b16b41e8104666343",
+      "hash": "5e58a84f6ee687696abddf1fcc11921b",
       "output": "../docs/per/laufer_milton/index.html"
     },
     "./datos/artistas/lyrio_claudia.yml": {
-      "hash": "cc296279114603562cbc5974a6167425",
+      "hash": "664ab32d89d3d976f8184bc0f8c62d0e",
       "output": "../docs/per/lyrio_claudia/index.html"
     },
     "./datos/artistas/buitron_virginia.yml": {
-      "hash": "f24bc29ec49ceb990e32a8dc88c8f2d7",
+      "hash": "23be9de8e96d3595558e22096af2487f",
       "output": "../docs/per/buitron_virginia/index.html"
     },
     "./datos/artistas/pereda_teresa.yml": {
-      "hash": "eee2aa90276001981d62d86c90f1ae22",
+      "hash": "416b9c79009b100c85fe0c0c13aa3af9",
       "output": "../docs/per/pereda_teresa/index.html"
     },
     "./datos/artistas/nazer_susana.yml": {
-      "hash": "049f6d18d3af41fd2bf8a1614ec4a026",
+      "hash": "da0245d3375f1d2311a9eb12f9eba049",
       "output": "../docs/per/nazer_susana/index.html"
     },
     "./datos/artistas/jezik_enrique.yml": {
-      "hash": "a04f79a30350f72ded00924a68e7024e",
+      "hash": "70f8bf7a7134341e658929a2d84ad01a",
       "output": "../docs/per/jezik_enrique/index.html"
     },
     "./datos/artistas/chocair_enrique.yml": {
-      "hash": "29ecf0f4ee2032c4c81acc61e852e373",
+      "hash": "6d16d39ebab12df1fd764fef66daf900",
       "output": "../docs/per/chocair_enrique/index.html"
     },
     "./datos/artistas/ciullini_le_forbici_di_manitu.yml": {
-      "hash": "2532282a9a10ee1552e9d86276d8cbdd",
+      "hash": "769339c24b5f34f8dd7bea55e1c7b33d",
       "output": "../docs/per/ciullini_le_forbici_di_manitu/index.html"
     },
     "./datos/artistas/holderbaum_flora.yml": {
-      "hash": "5c71b520ae069ed928490f784dd364d7",
+      "hash": "3c9bea534ff7704333f0b25326abb76e",
       "output": "../docs/per/holderbaum_flora/index.html"
     },
     "./datos/artistas/caro_antonio.yml": {
-      "hash": "0d0013ca8f7a3c253705c2ab92d1cf96",
+      "hash": "deb756b329296a838439bb5de3bf7cb1",
       "output": "../docs/per/caro_antonio/index.html"
     },
     "./datos/artistas/aguiar_fernando.yml": {
-      "hash": "11381511fade4b87f1a388eb0608c6e9",
+      "hash": "fa7e11248f2d5561b783902bc26338aa",
       "output": "../docs/per/aguiar_fernando/index.html"
     },
     "./datos/artistas/ivanchevich_cecilia.yml": {
-      "hash": "a71ccb7f81910769ffd857020cfff4b2",
+      "hash": "9cde5533266d5bbd19602d30c5a4ffdf",
       "output": "../docs/per/ivanchevich_cecilia/index.html"
     },
     "./datos/artistas/bonzon_sergio.yml": {
-      "hash": "9842639a913eb01bd16e160a6ca693c5",
+      "hash": "3e654cde5da3d2e824c8fec1ef8118d9",
       "output": "../docs/per/bonzon_sergio/index.html"
     },
     "./datos/artistas/merino_eugenio.yml": {
-      "hash": "9adcdf2a14d298cc04291bbc5ed21b10",
+      "hash": "83180f2288497fbdde302725212f8713",
       "output": "../docs/per/merino_eugenio/index.html"
     },
     "./datos/artistas/couratier_alberto.yml": {
-      "hash": "27c03377cedcaad75ce15a0840c3f426",
+      "hash": "8fc12d22c844a9769b5e0770e5461191",
       "output": "../docs/per/couratier_alberto/index.html"
     },
     "./datos/artistas/yashira_wendy.yml": {
-      "hash": "e769a6a305a258acda366e5c6ee8f5be",
+      "hash": "0c02e9bd31e4ac584153daf71bce9439",
       "output": "../docs/per/yashira_wendy/index.html"
     },
     "./datos/artistas/sierra_santiago.yml": {
-      "hash": "82d68566afc21d049e00e0a43c7e773a",
+      "hash": "10895a32fc0ff6986e59c03af4c4af46",
       "output": "../docs/per/sierra_santiago/index.html"
     },
     "./datos/artistas/cosega.yml": {
-      "hash": "635545e34bc3f76324f48c70a4e60d32",
+      "hash": "2b902a4ac52aaeb82fc9fdf2075fe189",
       "output": "../docs/per/cosega/index.html"
     },
     "./datos/artistas/noiser.yml": {
-      "hash": "e64a35049d01cd439d0946450b568214",
+      "hash": "7b92bd104ef6c7c612aa1818bdc794c9",
       "output": "../docs/per/noiser/index.html"
     },
     "./datos/artistas/peral_marcela.yml": {
-      "hash": "c1106d18bc1314778d4fec7d21729ab2",
+      "hash": "9ec0abde12adb32407afa9d3267c3850",
       "output": "../docs/per/peral_marcela/index.html"
     },
     "./datos/artistas/montiel_ale.yml": {
-      "hash": "e01dc3e0eea6bae9ae35a4b69ae50e5e",
+      "hash": "f6467562c6e83f5ff6c489245a9a3146",
       "output": "../docs/per/montiel_ale/index.html"
     },
     "./datos/artistas/salido_ricardo_omar.yml": {
-      "hash": "73660eba7d8750dc703d50b66b690d9d",
+      "hash": "7159b79d0e6b92892c1e4186a72350cb",
       "output": "../docs/per/salido_ricardo_omar/index.html"
     },
     "./datos/artistas/orensanz_marie.yml": {
-      "hash": "8eded2fcd99f1ae785c0fb31764b7035",
+      "hash": "0fa834884dd89a42e702277a08c84b07",
       "output": "../docs/per/orensanz_marie/index.html"
     },
     "./datos/artistas/zuniga_naime_anuar.yml": {
-      "hash": "868725ef60f0627e7ae3ccf50cb94504",
+      "hash": "a6f991c2877cfb1d50cf732c4d76f475",
       "output": "../docs/per/zuniga_naime_anuar/index.html"
     },
     "./datos/artistas/grippo_victor.yml": {
-      "hash": "a04f0ce4afa9f86c241f83c0899d2036",
+      "hash": "7c9f2b6b47f64d726583396ba0b46b2d",
       "output": "../docs/per/grippo_victor/index.html"
     },
     "./datos/artistas/chio_angelica.yml": {
-      "hash": "79c661b476292d9f5c1116b8d0881959",
+      "hash": "9ad7d1e8332dbd5b6ccff3bf19265b68",
       "output": "../docs/per/chio_angelica/index.html"
     },
     "./datos/artistas/moraes_simone.yml": {
-      "hash": "8508819f3c8c6f075ebb365b41ea35ce",
+      "hash": "2e85dbed2403d525b27c03649d791659",
       "output": "../docs/per/moraes_simone/index.html"
     },
     "./datos/artistas/macheratti_carlos_alberto.yml": {
-      "hash": "ddfef795325ae72f4e089354c5c1c7d3",
+      "hash": "7075e8cf845e6eee75aadd52f6818c42",
       "output": "../docs/per/macheratti_carlos_alberto/index.html"
     },
     "./datos/artistas/meitin_alejandro.yml": {
-      "hash": "0a7ea12f16558855cad8725fa7dca4cd",
+      "hash": "2278de92c3e5cbe697d40423a8aca7e3",
       "output": "../docs/per/meitin_alejandro/index.html"
     },
     "./datos/artistas/novarese_irina.yml": {
-      "hash": "79a102590fcf464fe90a5737f4d18a1c",
+      "hash": "98d12ef07c3610385ea10a0aa57f8dba",
       "output": "../docs/per/novarese_irina/index.html"
     },
     "./datos/artistas/golder_gabriela.yml": {
-      "hash": "728c31c0b38aa2f649ac0da8b33ae903",
+      "hash": "3667239d77074d45dd020af195101d78",
       "output": "../docs/per/golder_gabriela/index.html"
     },
     "./datos/artistas/pujol_inti.yml": {
-      "hash": "f9335ffa30b7b8492b451c48c0a8770f",
+      "hash": "091d0d8785103d2478e17c8deb7b4be6",
       "output": "../docs/per/pujol_inti/index.html"
     },
     "./datos/artistas/la_porfia_colectivo.yml": {
-      "hash": "3ec06956dceb34e054fe982e816ec2fc",
+      "hash": "49d25f591c87e7517ff90835311f70f8",
       "output": "../docs/per/la_porfia_colectivo/index.html"
     },
     "./datos/artistas/del_olmo_javier.yml": {
-      "hash": "2b633edf43537b0cdf3e8d9932a1f928",
+      "hash": "53645fc04e1ad891644b892cfc9f9339",
       "output": "../docs/per/del_olmo_javier/index.html"
     },
     "./datos/artistas/mura_monica.yml": {
-      "hash": "0bccb8854e4daca6012cfebe385ecdca",
+      "hash": "27e411162f636e8a375dd86a7689aa57",
       "output": "../docs/per/mura_monica/index.html"
     },
     "./datos/artistas/almeida_marcio.yml": {
-      "hash": "19cd2216912b5636f889191452e07845",
+      "hash": "6695a09104af7480fae6f08b9b0e8062",
       "output": "../docs/per/almeida_marcio/index.html"
     },
     "./datos/artistas/mugica_fernanda.yml": {
-      "hash": "616d331101f2c9ebb97bbd445d6be1b3",
+      "hash": "ec00aa9da8962f5e9ba523fa0aa37893",
       "output": "../docs/per/mugica_fernanda/index.html"
     },
     "./datos/artistas/machado_maria_jose.yml": {
-      "hash": "1d6821704b5576f76b824c98a8103758",
+      "hash": "36db112360ec5d133d9ee1e9ab4a2b00",
       "output": "../docs/per/machado_maria_jose/index.html"
     },
     "./datos/artistas/la_lengua_en_la_calle.yml": {
-      "hash": "257948ebd93f4b69d284fa8af8f1c21a",
+      "hash": "27063eee2fdf7c9b2ea088f1c9890bde",
       "output": "../docs/per/la_lengua_en_la_calle/index.html"
     },
     "./datos/artistas/bratfisch_miriam.yml": {
-      "hash": "bf6fb7a45c06895af668eb7ac650df9b",
+      "hash": "1b1c23c4e2564fa1fd6cfe8cb556b613",
       "output": "../docs/per/bratfisch_miriam/index.html"
     },
     "./datos/artistas/vilela_jimson.yml": {
-      "hash": "01bfbb1e76c47a0f972b914915a4b3d3",
+      "hash": "799dc7e0fc8422f798fb41bb3c2cc020",
       "output": "../docs/per/vilela_jimson/index.html"
     },
     "./datos/sedes/maca.yml": {
-      "hash": "6efb67403b9853e1b371ef0883916f77",
+      "hash": "7a648519c910fe3753962d877a090cd9",
       "output": "../docs/sds/maca/index.html"
     },
     "./datos/sedes/colectivo_juana_azurduy.yml": {
-      "hash": "6bf2a9d8e9009f72bf0717fc97c7429c",
+      "hash": "3b2a38cf32968e290c6770c7f1f844e4",
       "output": "../docs/sds/colectivo_juana_azurduy/index.html"
     },
     "./datos/sedes/unnoba_sum.yml": {
-      "hash": "d9ebe8260afe4410a9ac1ee848147b1f",
+      "hash": "a8ce3e55cfd7c3d1d2f96580f4a01ad1",
       "output": "../docs/sds/unnoba_sum/index.html"
     },
     "./datos/sedes/casa_negra.yml": {
-      "hash": "28f4cd358f61e7d33be060ab05e8fd76",
+      "hash": "6baba27d62b0e74868c162e4b2b2f6d6",
       "output": "../docs/sds/casa_negra/index.html"
     },
     "./datos/sedes/la_luz_buena.yml": {
-      "hash": "d367ad00095070ac195523e5a95ca074",
+      "hash": "0301f2f01e8a83c06e25b33ef8cd0048",
       "output": "../docs/sds/la_luz_buena/index.html"
     },
     "./datos/sedes/escuela_de_educacion_artistica_victor_grippo.yml": {
-      "hash": "1bb8b4719576c9ae47a48b07ba46bd43",
+      "hash": "57a140525409edb810d572d37121643e",
       "output": "../docs/sds/escuela_de_educacion_artistica_victor_grippo/index.html"
     },
     "./datos/sedes/casa-taller_torviso-sarobe.yml": {
-      "hash": "567cf2758a006bd9f3e8f6f2cc3e6425",
+      "hash": "462e4854d7dad4af2e5fb78b105607dd",
       "output": "../docs/sds/casa-taller_torviso-sarobe/index.html"
     },
     "./datos/sedes/casa_popular_dante_balestro.yml": {
-      "hash": "ae00e593bfde2a2a19ecf99b1b4ea2b3",
+      "hash": "bbd3da44e3bc7ea5e1008e09c9c9e746",
       "output": "../docs/sds/casa_popular_dante_balestro/index.html"
     },
     "./datos/sedes/unnoba_alicia_moreau_de_justo.yml": {
-      "hash": "9fadd88e7eca9dd0366b37dc7845f212",
+      "hash": "bb26323521508c9d33ab80a86c8d75c1",
       "output": "../docs/sds/unnoba_alicia_moreau_de_justo/index.html"
     },
     "./datos/sedes/espacio_galpon.yml": {
-      "hash": "a3673a8824776798f85f36795970ee14",
+      "hash": "9320fb6eaaf995012c82fa40d273e9fb",
       "output": "../docs/sds/espacio_galpon/index.html"
     },
     "./datos/sedes/dante_alighieri_junin.yml": {
-      "hash": "419bd2625856625ec0393a792d88a224",
+      "hash": "aa4bdaca22ff302f716f920479dbf7f1",
       "output": "../docs/sds/dante_alighieri_junin/index.html"
     },
     "./datos/sedes/museo_historico.yml": {
-      "hash": "6f941138ff4122506a8788ba44557856",
+      "hash": "90c7824a1c81564b4bdfa1b59e6481fb",
       "output": "../docs/sds/museo_historico/index.html"
     },
     "./datos/sedes/cluster_creativo.yml": {
-      "hash": "7cbfa6ea6b070b49a0266d7d32348342",
+      "hash": "cd0bf3617e1801421bb57fd2d6a0c097",
       "output": "../docs/sds/cluster_creativo/index.html"
     },
     "./datos/sedes/par1000_aula_teatro.yml": {
-      "hash": "a81e8f32581e1c26dde3e7a179af7b29",
+      "hash": "f5f8f7c5c1ed43005bbe859852488d92",
       "output": "../docs/sds/par1000_aula_teatro/index.html"
     },
     "./datos/sedes/escuela_de_teatro_gilberto_mesa.yml": {
-      "hash": "5243723338c2db43a30396dd1c90d9e5",
+      "hash": "79c5f3a16d490ca71a03865e2025f896",
       "output": "../docs/sds/escuela_de_teatro_gilberto_mesa/index.html"
     },
     "./datos/sedes/biblioteca_paz_y_trabajo.yml": {
-      "hash": "39f53a7df7bb5df73132ce795eaaa869",
+      "hash": "9acfd6dab2b3e7bbea44d3f2901428de",
       "output": "../docs/sds/biblioteca_paz_y_trabajo/index.html"
     },
     "./datos/sedes/sol_del_llano.yml": {
-      "hash": "a59df1dcf276c85a67e15366dc2a3d19",
+      "hash": "29d916db6db53e99f97eb904dcf1b58b",
       "output": "../docs/sds/sol_del_llano/index.html"
     },
     "./datos/sedes/centro_de_capacitacion_y_cultura_atsa.yml": {
-      "hash": "9b88a94815faab1bc1d359b471fc9dc2",
+      "hash": "fa633b25a16e3182be11759a53f5f2d4",
       "output": "../docs/sds/centro_de_capacitacion_y_cultura_atsa/index.html"
     },
     "./datos/sedes/el_espacio.yml": {
-      "hash": "37988096c854d513a798814e114cb9af",
+      "hash": "c2295d09891d570eabe12b5e989e3e8c",
       "output": "../docs/sds/el_espacio/index.html"
     },
     "./datos/sedes/hotel_dada.yml": {
-      "hash": "0ceedd6d3910741696ad09052fdedf33",
+      "hash": "b69d36f9eb9db75b20eaf6dbea70fa7f",
       "output": "../docs/sds/hotel_dada/index.html"
     },
     "./datos/sedes/704_oficina_de_arte.yml": {
-      "hash": "26c4524a7ee8613faa7cca7319b0a505",
+      "hash": "a91aa782c40c6afe971b0e6159a9186b",
       "output": "../docs/sds/704_oficina_de_arte/index.html"
     },
     "./datos/sedes/horno_de_grippo.yml": {
-      "hash": "f7181a4068eaa7911621fb11a17a173e",
+      "hash": "1582c262b35cf76c9f3082b7c0706efd",
       "output": "../docs/sds/horno_de_grippo/index.html"
     },
     "./datos/sedes/pnlg.yml": {
-      "hash": "d80235698252c4caf468c94b2f82c7df",
+      "hash": "2c53cba80492f99ea3ec67dd66bc7b10",
       "output": "../docs/sds/pnlg/index.html"
     },
     "./datos/sedes/espacio_panorama.yml": {
-      "hash": "a6177ed3eae5027a7a1b604cd8e29766",
+      "hash": "68f339aa79989af80304c149f56f45f2",
       "output": "../docs/sds/espacio_panorama/index.html"
     },
     "./datos/sedes/fundacion_casa_pronto.yml": {
-      "hash": "2dd5940791dc9e3a5860eec3dd59c1ea",
+      "hash": "1c501d9e47a1be7270651ab149a1f1ae",
       "output": "../docs/sds/fundacion_casa_pronto/index.html"
     },
     "./datos/sedes/escuela_de_arte_xul_solar.yml": {
-      "hash": "4a7d2b59a390713553c0af7bfd953bd1",
+      "hash": "463372f09f442b3325f3686488a40dee",
       "output": "../docs/sds/escuela_de_arte_xul_solar/index.html"
     },
     "./datos/sedes/centro_cultural_marea_cultura.yml": {
-      "hash": "21e184f65df6466c23eee8c6dc84c29e",
+      "hash": "f28397dff1a3aec4d2fbf4ba36dc2bf8",
       "output": "../docs/sds/centro_cultural_marea_cultura/index.html"
     },
     "./datos/bitacora/2026-11-28-09-00_en_fundacion_kavlin.yml": {
-      "hash": "23ae7bbdcc32401efc490fd9b4e33b86",
+      "hash": "4b8fdeaa3bdcbb1beed81e5c5572465b",
       "output": "../docs/bit/2026-11-28-09-00_en_fundacion_kavlin/index.html"
     },
     "./datos/bitacora/2026-04-29-22-20_victor_grippo.yml": {
-      "hash": "8814f6de64adb68ca3681150033e709f",
+      "hash": "78d432ed4e36091c170325284159488c",
       "output": "../docs/bit/2026-04-29-22-20_victor_grippo/index.html"
     },
     "./datos/bitacora/2024-09-10-08-00_saco_y_posverso.yml": {
-      "hash": "f4be5bfdbb31b6c0427b08599497ecb8",
+      "hash": "a1b8b7350fa553a9cd40dc23c704a06c",
       "output": "../docs/bit/2024-09-10-08-00_saco_y_posverso/index.html"
     },
     "./datos/bitacora/2026-07-28-19-00_1_minute_de_autohypnosis.yml": {
-      "hash": "673e1e97cf4b3b037fc04a60d87821a8",
+      "hash": "025cb6c05fb38cd37f77363cdf35f496",
       "output": "../docs/bit/2026-07-28-19-00_1_minute_de_autohypnosis/index.html"
     },
     "./datos/bitacora/2026-02-04-16-00_antonio_caro.yml": {
-      "hash": "aee86d475ad232372ab5f9ddee8185c0",
+      "hash": "6f102dee6f8673ad86e86baef99f4062",
       "output": "../docs/bit/2026-02-04-16-00_antonio_caro/index.html"
     },
     "./datos/bitacora/2024-08-22-22-30_inscripcion_mediadores.yml": {
-      "hash": "d405fd6142e60c68db9060067448987f",
+      "hash": "3fa3d22d34a7aac6c316376003bd0e40",
       "output": "../docs/bit/2024-08-22-22-30_inscripcion_mediadores/index.html"
     },
     "./datos/bitacora/2025-10-08-10-50_adios_a_clemente_padin.yml": {
-      "hash": "0dabf8ab0f5f9a2d61f3e0c41d25331c",
+      "hash": "78eeef5995515e6aadb15f58dcda071d",
       "output": "../docs/bit/2025-10-08-10-50_adios_a_clemente_padin/index.html"
     },
     "./datos/bitacora/2026-07-28-18-30_posverso_radio.yml": {
-      "hash": "581b8d68527a2a7cf1b3a28d9543eb20",
+      "hash": "4c818f63c36ae3134e5637cf7e4124f6",
       "output": "../docs/bit/2026-07-28-18-30_posverso_radio/index.html"
     },
     "./datos/bitacora/2024-10-05-01-00_homenaje_a_luis_pazos.yml": {
-      "hash": "3d044acf6731d94d309131cb8dfdf2f2",
+      "hash": "9bf9c9c9ef8396d615047cafaa67a207",
       "output": "../docs/bit/2024-10-05-01-00_homenaje_a_luis_pazos/index.html"
     },
     "./datos/bitacora/2026-07-28-18-00_posverso_poliniza.yml": {
-      "hash": "906468bfdc3c8343715047ec763db049",
+      "hash": "925e5bea0c832c1ef608677ddfaa2ac2",
       "output": "../docs/bit/2026-07-28-18-00_posverso_poliniza/index.html"
     },
     "./datos/bitacora/2024-06-01-21-00_posverso_de_interes_municipal_y_cultural.yml": {
-      "hash": "6145688656b3328b1094d0f8b90a6b56",
+      "hash": "87b54939ef5cc9ef372756818ac0e99b",
       "output": "../docs/bit/2024-06-01-21-00_posverso_de_interes_municipal_y_cultural/index.html"
     },
     "./datos/bitacora/2026-09-01-16-10_ecos_persistentes.yml": {
-      "hash": "a1e2c27c4cbe999830d858b113c36955",
+      "hash": "a685dd0253e13b3449b0573b3f03f28e",
       "output": "../docs/bit/2026-09-01-16-10_ecos_persistentes/index.html"
     },
     "./datos/bitacora/2026-05-06-23-15_radioarte_seleccionados.yml": {
-      "hash": "f3592aeae5aaa5d2470e320831dcf23c",
+      "hash": "eb0a0897145d34a256b0a96325dd0b21",
       "output": "../docs/bit/2026-05-06-23-15_radioarte_seleccionados/index.html"
     },
     "./datos/bitacora/2024-04-25-17-30_presentacion_vigo.yml": {
-      "hash": "0fcb6c96195b4c36ca3ecda197daa653",
+      "hash": "0db73d875ae75c50c36c2927b4d74ce3",
       "output": "../docs/bit/2024-04-25-17-30_presentacion_vigo/index.html"
     },
     "./datos/bitacora/2024-04-29-17-30_programa_completo.yml": {
-      "hash": "913f639f9ada29eb90776d1a47b20b19",
+      "hash": "38998c5006dd975aa91a603ce564aad1",
       "output": "../docs/bit/2024-04-29-17-30_programa_completo/index.html"
     },
     "./datos/bitacora/2025-11-15-13-30_poeticas_ancestrales.yml": {
-      "hash": "24c1d0dc19afed5ed5d0deb49c3186ec",
+      "hash": "5614cda8d0e68b801aaaf932addf6eee",
       "output": "../docs/bit/2025-11-15-13-30_poeticas_ancestrales/index.html"
     },
     "./datos/bitacora/2026-09-01-16-00_entrevista_artishock.yml": {
-      "hash": "e032c4711aa86b5c522290da32a4f1f3",
+      "hash": "0f741e5bb4aa746ab845de64ffea2bb2",
       "output": "../docs/bit/2026-09-01-16-00_entrevista_artishock/index.html"
     },
     "./datos/bitacora/2024-12-10-17-00_bienal_saco.yml": {
-      "hash": "53f94e5bee8c53132a57b2ca57411a3f",
+      "hash": "2a07fa0000b3913c8d7fb041238e99b6",
       "output": "../docs/bit/2024-12-10-17-00_bienal_saco/index.html"
     },
     "./datos/bitacora/2024-02-14-21-00_open_call.yml": {
-      "hash": "32615ead9a504808ea5ee77da393661c",
+      "hash": "98918f5b112896b4ea8a9cdc9b314c14",
       "output": "../docs/bit/2024-02-14-21-00_open_call/index.html"
     },
     "./datos/bitacora/2024-06-04-14-30_raventois_programa_educativo.yml": {
-      "hash": "99c4923921b1cebb4649dc52d51ab18f",
+      "hash": "95d9118338a29b4c4f310ff88ac60793",
       "output": "../docs/bit/2024-06-04-14-30_raventois_programa_educativo/index.html"
     },
     "./datos/bitacora/2024-02-14-22-00_mailart_poetry.yml": {
-      "hash": "ba40264c7aa04d7f5331b72d6dec511e",
+      "hash": "c1e3d83f5b62572efd52043a86efbc67",
       "output": "../docs/bit/2024-02-14-22-00_mailart_poetry/index.html"
     },
     "./datos/bitacora/2024-05-25-23-59_preseleccionados_de_convocatoria.yml": {
-      "hash": "1846140faa16f8aa580f7cc961de54a8",
+      "hash": "fb459083839ac853ef1e71c424854521",
       "output": "../docs/bit/2024-05-25-23-59_preseleccionados_de_convocatoria/index.html"
     },
     "./datos/bitacora/2024-08-20-00-00_jornadas_de_capacitacion.yml": {
-      "hash": "b09589d01bd14aee16349a617cb20d28",
+      "hash": "8c7c15adee8ac4f810ed905a44831e62",
       "output": "../docs/bit/2024-08-20-00-00_jornadas_de_capacitacion/index.html"
     },
     "./datos/bitacora/2026-05-03-17-00_lanzamiento_2026.yml": {
-      "hash": "50e01fe1053fa86b53064f007ac9c252",
+      "hash": "7c7afcdd9b75895a08bc73efb11b0830",
       "output": "../docs/bit/2026-05-03-17-00_lanzamiento_2026/index.html"
     },
     "./datos/bitacora/2024-06-29-10-00_inicio_programa_educativo.yml": {
-      "hash": "f6f781aa988f969473d996ef28552d5d",
+      "hash": "906ade60c3dec56d1c68405ef4c84c5d",
       "output": "../docs/bit/2024-06-29-10-00_inicio_programa_educativo/index.html"
     },
     "./datos/bitacora/2026-09-01-16-05_apertura.yml": {
-      "hash": "f87c57b2dfd7b67fbb79a195fe6ffaae",
+      "hash": "438570bbfa4d3e65e2ac21ddb80ef3ec",
       "output": "../docs/bit/2026-09-01-16-05_apertura/index.html"
     },
     "./datos/bitacora/2025-09-18-17-00_bienal_do_sertao.yml": {
-      "hash": "095070195936bc9e9060c73e4830664a",
+      "hash": "df15a08c0f6e588566f3993b7bad81a5",
       "output": "../docs/bit/2025-09-18-17-00_bienal_do_sertao/index.html"
     },
     "./datos/bitacora/2024-02-14-23-00_utsanga.yml": {
-      "hash": "1e39b05916d05c0639cf93ef34bc2241",
+      "hash": "4aa6e2c8cf2ae88f4adfaf2ad9623bac",
       "output": "../docs/bit/2024-02-14-23-00_utsanga/index.html"
     },
     "./datos/bitacora/2024-12-14-10-00_poetry_bank.yml": {
-      "hash": "b268008aad329552e8a10d540a8b5abc",
+      "hash": "2ad222066a88e4026e54a0b0cf22a59a",
       "output": "../docs/bit/2024-12-14-10-00_poetry_bank/index.html"
     },
     "./datos/bitacora/2024-07-13-04-00_cronograma_completo.yml": {
-      "hash": "93c02ce67bf5049def830bfc968976dd",
+      "hash": "d54c790aee2fd813470e7d465229e1b7",
       "output": "../docs/bit/2024-07-13-04-00_cronograma_completo/index.html"
     },
     "./datos/bitacora/2025-08-25-16-00_vigo_volumen_2.yml": {
-      "hash": "36c71bf0556aa0a54800a59306a1115d",
+      "hash": "5f6e3ac1e47c93cf1f66ce3e440221c8",
       "output": "../docs/bit/2025-08-25-16-00_vigo_volumen_2/index.html"
     },
     "./datos/bitacora/2024-05-05-15-00_programa_educativo.yml": {
-      "hash": "f0f0d3e691b6be38cb81549eb2d52493",
+      "hash": "7d634a8e1820d1a3e1a5498c2a7c20f4",
       "output": "../docs/bit/2024-05-05-15-00_programa_educativo/index.html"
     },
     "./datos/bitacora/2026-02-20-15-00_radioart_opencall.yml": {
-      "hash": "b9323659cf190f186aff45986a9e74e3",
+      "hash": "a735b87989b5b45d2e0d12868a0d74a5",
       "output": "../docs/bit/2026-02-20-15-00_radioart_opencall/index.html"
     },
     "./datos/bitacora/2024-03-28-01-00_vigo.yml": {
-      "hash": "6e1e23122e89d50232bf7c174d92f5b3",
+      "hash": "1c349d0d8feedb00c8e5a58bedb4e9dc",
       "output": "../docs/bit/2024-03-28-01-00_vigo/index.html"
     },
     "./datos/bitacora/2024-10-05-00-30_libro_catalogo.yml": {
-      "hash": "3a1bfd6e810a5061582253f19e04b18e",
+      "hash": "c0cd685efe6f59c6e28be69b6cd3a3ac",
       "output": "../docs/bit/2024-10-05-00-30_libro_catalogo/index.html"
     },
     "./datos/bitacora/2024-10-04-00-00_poeticas_de_la_resistencia.yml": {
-      "hash": "7de64adbe39e44c6eade6bfd50584ce2",
+      "hash": "f59a635539156361b8c9eb3f1e2da4da",
       "output": "../docs/bit/2024-10-04-00-00_poeticas_de_la_resistencia/index.html"
     },
     "./datos/bitacora/2025-02-18-18-35_posverso_en_milan.yml": {
-      "hash": "b18816bd5b95405adb8421dc8cdf0c9e",
+      "hash": "04372f89766780ca94c7d3feb7ba53be",
       "output": "../docs/bit/2025-02-18-18-35_posverso_en_milan/index.html"
     },
     "./datos/bitacora/2026-04-29-22-10_docks.yml": {
-      "hash": "b9100179766968e36449d6a2aabb0070",
+      "hash": "1439e0138811ef2854fd8707a31e6e26",
       "output": "../docs/bit/2026-04-29-22-10_docks/index.html"
     },
     "./datos/bitacora/2024-03-27-01-00_be_cult.yml": {
-      "hash": "ea090c98e4c631b054c85a534af4f9ec",
+      "hash": "4350f1122a40031fa00aa83e97967b39",
       "output": "../docs/bit/2024-03-27-01-00_be_cult/index.html"
     },
     "./datos/bitacora/2024-12-06-16-00_mail_art_day.yml": {
-      "hash": "c3cf78aeeb0a396b9421ffa4074426d4",
+      "hash": "c6bb68182e42754dbf0991359d354a57",
       "output": "../docs/bit/2024-12-06-16-00_mail_art_day/index.html"
     },
     "./datos/bitacora/2024-03-25-08-00_resist_exist.yml": {
-      "hash": "21a778de4ad2fe9f488974a421d15325",
+      "hash": "57467ba2a37e714639ca7ecab77b55af",
       "output": "../docs/bit/2024-03-25-08-00_resist_exist/index.html"
     },
     "./datos/bitacora/2026-07-08-03-00_contratextos_y_contraescrituras.yml": {
-      "hash": "01becf7f363f728716807898d905c06d",
+      "hash": "10e723c3d437b5dcf93b2a0e8b11516a",
       "output": "../docs/bit/2026-07-08-03-00_contratextos_y_contraescrituras/index.html"
     },
     "./datos/bitacora/2024-06-17-17-00_listado_de_artistas_seleccionados.yml": {
-      "hash": "e6a16050536d453313f4ca5b47f3a5a9",
+      "hash": "5eeafc4cddc4e72ac7a3935ee64df6be",
       "output": "../docs/bit/2024-06-17-17-00_listado_de_artistas_seleccionados/index.html"
     },
     "./datos/bitacora/2025-04-28-22-00_interiormente_marie_orenzans.yml": {
-      "hash": "51173af9e1b31890178b2aea896c0b66",
+      "hash": "3413ae019b7a3e9ca734c713470ab4b1",
       "output": "../docs/bit/2025-04-28-22-00_interiormente_marie_orenzans/index.html"
     },
     "./datos/bitacora/2024-09-02-20-00_muestra_clemente_padin.yml": {
-      "hash": "28a427eb7414d22cace68b2e449ddb78",
+      "hash": "fc969f62da07d473cb12effda27ad3b6",
       "output": "../docs/bit/2024-09-02-20-00_muestra_clemente_padin/index.html"
     },
     "./datos/bitacora/2026-05-23-09-30_musica_de_ruidos.yml": {
-      "hash": "5cc39d40bc552380e0be5162e7c8b963",
+      "hash": "4053ad1babf7ffd01e784bb2d6028c62",
       "output": "../docs/bit/2026-05-23-09-30_musica_de_ruidos/index.html"
     },
     "./datos/bitacora/2024-08-29-00-00_talleres.yml": {
-      "hash": "b89fc06bf60282bd081e48066556bd51",
+      "hash": "ac0e5bea34607e9de4ac638a0b070c26",
       "output": "../docs/bit/2024-08-29-00-00_talleres/index.html"
     },
     "./datos/bitacora/2025-01-20-19-00_en_artishock.yml": {
-      "hash": "c12a25b850711ee8385582a1cb629a2f",
+      "hash": "efb541f18625c29e44f17dc1589aabb2",
       "output": "../docs/bit/2025-01-20-19-00_en_artishock/index.html"
     },
     "./datos/bitacora/2025-12-31-15-30_artistas_2026.yml": {
-      "hash": "ed270c3b586c395458a1425a50b0a24f",
+      "hash": "e7a5879196ab225a6a9bb6fb463ee0d4",
       "output": "../docs/bit/2025-12-31-15-30_artistas_2026/index.html"
     },
     "./datos/bitacora/2025-09-23-18-30_posverso_2026.yml": {
-      "hash": "7f22240a037dcda1efdc5bd0dbfdb27b",
+      "hash": "b06c74fd28b44317905c836601b3fff6",
       "output": "../docs/bit/2025-09-23-18-30_posverso_2026/index.html"
     },
     "./datos/publicaciones/material_didactico__arte_moderno_y_contemporaneo.yml": {
-      "hash": "6b9aa0a0e12c853b14d3f17ed6d8db5a",
+      "hash": "e43fc1c17ebd0df4f39ffbc827aacf18",
       "output": "../docs/pub/material_didactico__arte_moderno_y_contemporaneo/index.html"
     },
     "./datos/publicaciones/revista_hotel_dada_n_16.yml": {
-      "hash": "685e5edb345cf10101ac8779c61c68b0",
+      "hash": "e8da88b73869b6791880652176728602",
       "output": "../docs/pub/revista_hotel_dada_n_16/index.html"
     },
     "./datos/publicaciones/material_didactico__poesia_y_accion.yml": {
-      "hash": "d7e764758bbfb0e75cca4170859db8ac",
+      "hash": "77272440181f6bc2022101032e7f3ec2",
       "output": "../docs/pub/material_didactico__poesia_y_accion/index.html"
     },
     "./datos/publicaciones/cuerpo_escritura_y_arte_sonoro.yml": {
-      "hash": "b490bc9a40918a1708f639f5beea6a3a",
+      "hash": "cb089051aaf13b5139fd507109641af7",
       "output": "../docs/pub/cuerpo_escritura_y_arte_sonoro/index.html"
     },
     "./datos/publicaciones/mad_2024.yml": {
-      "hash": "20df16684e595d3fb60b81b44d85b238",
+      "hash": "609ddd77b69c6028ef4c48ee6ba1efdf",
       "output": "../docs/pub/mad_2024/index.html"
     },
     "./datos/publicaciones/vigo_volumen_1.yml": {
-      "hash": "74004e20734824fbcbe324cf252c22dd",
+      "hash": "3ae4e4340a980955bcb4cc2d27bd7e72",
       "output": "../docs/pub/vigo_volumen_1/index.html"
     },
     "./datos/publicaciones/material_didactico__poeticas_sonoras.yml": {
-      "hash": "7c962489c5fc1e31aa1bab4e4034d132",
+      "hash": "f5a35b0640a6100fc08edf7576a9fa2f",
       "output": "../docs/pub/material_didactico__poeticas_sonoras/index.html"
     },
     "./datos/publicaciones/verbovisualidad_oriental_y_america_verbovisual.yml": {
-      "hash": "1723690225fc0f4edae943aacb93750f",
+      "hash": "cf0ccf1463867373ecafa4955d92f23e",
       "output": "../docs/pub/verbovisualidad_oriental_y_america_verbovisual/index.html"
     },
     "./datos/publicaciones/material_didactico__poesia_visual.yml": {
-      "hash": "3ff977377a7b8a15a9451b34642b03af",
+      "hash": "aec1804a1b70bee66fe63f083fa6863c",
       "output": "../docs/pub/material_didactico__poesia_visual/index.html"
     },
     "./datos/publicaciones/revista_hotel_dada_n_17_18.yml": {
-      "hash": "fb2e8ff185398e63a0b16eadfa0b8637",
+      "hash": "723b90952739fbbabf400b2505d2a5fb",
       "output": "../docs/pub/revista_hotel_dada_n_17_18/index.html"
     },
     "./datos/mediacion_educativa/2024-08-13-00-00__jornadas_de_capacitacion.yml": {
-      "hash": "fbbe7691905071cfa2c6cddf6d35d102",
+      "hash": "7366e94f391ffdb54218fa564a697e16",
       "output": "../docs/edu/2024-08-13-00-00__jornadas_de_capacitacion/index.html"
     },
     "./datos/mediacion_educativa/2024-06-27-08-30__inicio_programa_educativo.yml": {
-      "hash": "8df1f2d0e0cf7b87b885957b79263e57",
+      "hash": "557b9abec6a0f2e9e0f83e9775487fbe",
       "output": "../docs/edu/2024-06-27-08-30__inicio_programa_educativo/index.html"
     },
     "./datos/mediacion_educativa/2024-09-23-18-00__capacitacion_en_instituto_129.yml": {
-      "hash": "0155f301afe9441b5c65971145f13322",
+      "hash": "845cb5431de013ba8afe6449eb0a0d24",
       "output": "../docs/edu/2024-09-23-18-00__capacitacion_en_instituto_129/index.html"
     },
     "./datos/mediacion_educativa/2024-06-26-08-00__aproximacion_a_la_poesia_experimental.yml": {
-      "hash": "546c840fe8705f16819805173a7a598f",
+      "hash": "84bbfe4846da5177f5836c6660a12539",
       "output": "../docs/edu/2024-06-26-08-00__aproximacion_a_la_poesia_experimental/index.html"
     },
     "./datos/paginas/2026_exibicion_ecos_persistentes.yml": {
-      "hash": "d0fd507a05a0c31361881f8f036087e6",
+      "hash": "3b03523d6932d8105dde6f265f040a06",
       "output": "../docs/pag/exhibicion-ecos_persistentes_2026/index.html"
     },
     "./datos/paginas/2024_eje_tematico.yml": {
-      "hash": "f37b79040fca4f242b1359779b09c8aa",
+      "hash": "54ff1389af226e0a6541b8517da49569",
       "output": "../docs/pag/eje_tematico_2024/index.html"
     },
     "./datos/paginas/2024_exhibicion_12_videobardo.yml": {
-      "hash": "2627326ca7558eb7d74cdb90dcc2781e",
+      "hash": "d9016ab33d0ff2a116a2e8a7f379745d",
       "output": "../docs/pag/exhibicion_videobardo/index.html"
     },
     "./datos/paginas/2026_equipo.yml": {
-      "hash": "49f4ac740cc9a24b8a61cae7e28303cb",
+      "hash": "2cf9a4da93d5708c24edd521302847f3",
       "output": "../docs/pag/equipo_bienal_2026/index.html"
     },
     "./datos/paginas/2024_exhibicion_11_marginalia.yml": {
-      "hash": "c3f41611964a30f279111814ac0df55b",
+      "hash": "59d7f88b2c9ae739c37d8daa7150ebd7",
       "output": "../docs/pag/exhibicion_marginalia/index.html"
     },
     "./datos/paginas/bitacora.yml": {
-      "hash": "c791d01a5288e7281e73a8f7e68534b5",
+      "hash": "e0d5db8d8764ce2cc42d07aa04ea1531",
       "output": "../docs/bit/index.html"
     },
     "./datos/paginas/prensa.yml": {
-      "hash": "4e2994bdbc30879c000c912725182bc9",
+      "hash": "b90dc3ff86fc66e7a191a9db712d4af7",
       "output": "../docs/pag/prensa/index.html"
     },
     "./datos/paginas/2024_artistas.yml": {
-      "hash": "0323ce7bd169ba67335711a112cff0fc",
+      "hash": "aabdf020e6a9101f60f3ff5e139781be",
       "output": "../docs/pag/artistas_2024/index.html"
     },
     "./datos/paginas/2024_exhibicion_05_viva_palestina_viva.yml": {
-      "hash": "8db13641862934ff3f74fea939da9238",
+      "hash": "643a9edaa2ecd60bacde8f70e68a2c6d",
       "output": "../docs/pag/exhibicion_viva_palestina_viva/index.html"
     },
     "./datos/paginas/2024_sala-poeticas_electronicas.yml": {
-      "hash": "e0c903d2ccfcbf649c7bed672751b2e5",
+      "hash": "5053f70e72dd295e61b3f7000990c90d",
       "output": "../docs/pag/sala-poeticas_electronicas_2024/index.html"
     },
     "./datos/paginas/2026_exhibiciones.yml": {
-      "hash": "a73e7218b973503a8df59d790227bab1",
+      "hash": "067e7bce0ec4649e784a1fa2cf9f07d3",
       "output": "../docs/pag/exhibiciones_2026/index.html"
     },
     "./datos/paginas/2026_tc_fantasias_oscuras.yml": {
-      "hash": "0861a9ff2f78ac1e675186db4211beb1",
+      "hash": "553347c1ba5b0f0052af5c53729b2c8b",
       "output": "../docs/pag/fantasias_oscuras_2026/index.html"
     },
     "./datos/paginas/2024_cronograma.yml": {
-      "hash": "d17eac0cba622fcf38c14f166c82ac7b",
+      "hash": "0ea4878ae820cf5e02a27ffe893921ad",
       "output": "../docs/pag/cronograma_2024/index.html"
     },
     "./datos/paginas/2024_artistas_homenajeados.yml": {
-      "hash": "c55af91843b90253a501387ec39237fd",
+      "hash": "61bf13c8907afaa56ce2b8bb3f8b9584",
       "output": "../docs/pag/artistas_homenajeados_2024/index.html"
     },
     "./datos/paginas/2024_exhibicion_grupo_acciones_performances.yml": {
-      "hash": "b15e25de8d2344520576b8a4a5349107",
+      "hash": "b548e74620f7bc7aac012f02bbe38257",
       "output": "../docs/pag/exhibiciones_acciones_y_performances_2024/index.html"
     },
     "./datos/paginas/portada.yml": {
-      "hash": "613210d271e443d2630dccf0a8c84727",
+      "hash": "c5ae598f1c2fa59d14f9be34e6b13d15",
       "output": "../docs/index.html"
     },
     "./datos/paginas/error_404.yml": {
-      "hash": "4791cd56a49e66b56fd0ce17ae37d13f",
+      "hash": "0301829936cf1c15a2fba032cd0a5726",
       "output": "../docs/404.html"
     },
     "./datos/paginas/2024_exhibicion_09_videopoeticas.yml": {
-      "hash": "cd8ad194301f3b518a1fc4411bf05dd0",
+      "hash": "241f7f51a16d36fd17b70a9cf4d10a4c",
       "output": "../docs/pag/exhibicion_videopoeticas/index.html"
     },
     "./datos/paginas/2024_sedes.yml": {
-      "hash": "e137f58f69881c7a58d6db8594fa9a14",
+      "hash": "308af20bad101d2e3449e99c27afe4c6",
       "output": "../docs/pag/sedes_2024/index.html"
     },
     "./datos/paginas/publicaciones.yml": {
-      "hash": "eed28f627b11dc682a25a120a22b52b7",
+      "hash": "e3223ea012512c7b177c9053141390fe",
       "output": "../docs/pag/publicaciones/index.html"
     },
     "./datos/paginas/contacto.yml": {
-      "hash": "e56240e20c1d867a4ebaa6fdec975b47",
+      "hash": "b261d5b9847cfb502d26a2ac15aeedef",
       "output": "../docs/pag/contacto/index.html"
     },
     "./datos/paginas/2026_sedes.yml": {
-      "hash": "3176f432b35c5aa6dad2886c71dbd0c3",
+      "hash": "36906fe971c29c83f18bcda181146afd",
       "output": "../docs/pag/sedes_2026/index.html"
     },
     "./datos/paginas/2026_artistas.yml": {
-      "hash": "2967b6066c7db3533e1a10475fe538d3",
+      "hash": "3c5d70c5af61757849ecfefa851e18e0",
       "output": "../docs/pag/artistas_2026/index.html"
     },
     "./datos/paginas/acerca_de_la_bienal.yml": {
-      "hash": "dda51abb18d0ca608682f8d13c9132e5",
+      "hash": "731d9bc79890033affd56f1b1c05af99",
       "output": "../docs/pag/acerca_de_la_bienal/index.html"
     },
     "./datos/paginas/2026_eje_tematico.yml": {
-      "hash": "02de1a896d99efcaae8cab09c09932ca",
+      "hash": "f1fda32adc5428fdfb52d8611b4605b5",
       "output": "../docs/pag/eje_tematico_2026/index.html"
     },
     "./datos/paginas/2024_exhibicion_03_el_coleccionista_de_oficios_ricardo_salido.yml": {
-      "hash": "2d8b510921ed20b37aae3925cff564d2",
+      "hash": "158e2a9d6bde72f92f8ffe8ba354ac73",
       "output": "../docs/pag/exhibicion_el_coleccionista_de_oficios_ricardo_salido/index.html"
     },
     "./datos/paginas/2026_tc_poeticas_electronicas.yml": {
-      "hash": "4088ee1d4f525f27a6ca309328fe5e8f",
+      "hash": "53edd51ea33989ce22be208b21354432",
       "output": "../docs/pag/poeticas_electronicas_2026/index.html"
     },
     "./datos/paginas/2024_equipo_curatorial.yml": {
-      "hash": "88217734bba3108c6ee438ad730ee69f",
+      "hash": "edea26c28cab2878931a13b684b50cd5",
       "output": "../docs/pag/equipo_curatorial_2024/index.html"
     },
     "./datos/paginas/2026_radio_art_opencall.yml": {
-      "hash": "731390b09fff2e5a4cf3564f13edf320",
+      "hash": "fe522b4e202fa06f3b402c511e9cc58f",
       "output": "../docs/pag/2026_radio_art_opencall/index.html"
     },
     "./datos/paginas/2024_exhibicion_07_espacio_liminar.yml": {
-      "hash": "ff7cc49f64028f158e3d82afcbbede66",
+      "hash": "363ab5cb00f198086b4044d02f834b01",
       "output": "../docs/pag/exhibicion_poesia_liminar/index.html"
     },
     "./datos/paginas/2024_exhibicion_02_capsula_sonora.yml": {
-      "hash": "46f291de34cdbbaac5a351496d520a67",
+      "hash": "42d1bd66e5e54397b5ca540a377ebf4c",
       "output": "../docs/pag/exhibicion_capsula_sonora/index.html"
     },
     "./datos/paginas/2024_exhibiciones.yml": {
-      "hash": "1802f46b37f28e42bf21638902d65016",
+      "hash": "665d7f16a667bb782c48b456c72300ce",
       "output": "../docs/pag/exhibiciones_2024/index.html"
     },
     "./datos/paginas/2024_exhibicion_08_mail_art_poetry.yml": {
-      "hash": "49b7a6d436a9975f5e491e114b09899e",
+      "hash": "564d783a8cd97209f20e9481ac62e810",
       "output": "../docs/pag/exhibicion_mail_art_poetry/index.html"
     },
     "./datos/paginas/2024_evento_teorico.yml": {
-      "hash": "416544467238f47a2d00a96e1d17408c",
+      "hash": "43758d70e3d7bb66fabb4b98b9f52a44",
       "output": "../docs/pag/evento_teorico_2024/index.html"
     },
     "./datos/paginas/2026_programa.yml": {
-      "hash": "246d31d25f5377e063ac67bff98626a9",
+      "hash": "7971c5dcea00aaf014d49f756db1d6b1",
       "output": "../docs/pag/programa_2026/index.html"
     },
     "./datos/paginas/socios.yml": {
-      "hash": "bec9876e93058de4643c1f31cb0f749b",
+      "hash": "5cad886977518948b7699ce09911d117",
       "output": "../docs/pag/socios/index.html"
     },
     "./datos/paginas/2024_exhibicion_grupo_poesiafonetica_artesonoro.yml": {
-      "hash": "bca24393e239f220019a012319838808",
+      "hash": "2c104fa4afe5b52476a74b7458692eea",
       "output": "../docs/pag/exhibiciones_poesia_fonetica_y_arte_sonoro_2024/index.html"
     },
     "./datos/paginas/2024_exhibicion_06_la_poetica_de_la_aridez.yml": {
-      "hash": "e16603cad222df9a151c9cd47d7fe7ee",
+      "hash": "46c707986d13133f8241e594589436bd",
       "output": "../docs/pag/exhibicion_la_poetica_de_la_aridez/index.html"
     },
     "./datos/paginas/2024_educativo.yml": {
-      "hash": "733e271b9b5635e7e9b5734cf6ad549b",
+      "hash": "01457ce7e0b60bd5d8c83abf65c610d4",
       "output": "../docs/pag/mediacion_educativa_2024/index.html"
     },
     "./datos/paginas/2024_exhibicion_01_poeticas_de_la_resistencia.yml": {
-      "hash": "e1581ccc27cd30a9cd3bfe686b0ce5e7",
+      "hash": "e8260ef6e57b3b1e1a11d6161e043bad",
       "output": "../docs/pag/exhibicion_poeticas_de_la_resistencia/index.html"
     },
     "./datos/paginas/2026_kit_prensa.yml": {
-      "hash": "c380838c2f06c71040e5360753fb499d",
+      "hash": "f518ba0b32f30d2a51688ad24086c925",
       "output": "../docs/pag/2026_kit_prensa/index.html"
     },
     "./datos/paginas/2024_socios.yml": {
-      "hash": "b2b58a072b29ceb5638c215fc16ed912",
+      "hash": "19d4a091ca55122937de11afb053f1d1",
       "output": "../docs/pag/2024_socios/index.html"
     },
     "./datos/paginas/2024_exhibicion_04_resist_exist.yml": {
-      "hash": "7d75f03f6ae6fce4102330a1e82178bd",
+      "hash": "1b3ff7a422d5d3dba286e379c132b0df",
       "output": "../docs/pag/exhibicion_resist_exist/index.html"
     },
     "./datos/paginas/2024_bienal.yml": {
-      "hash": "4dc7f59ce6443fbf85e950a768539e24",
+      "hash": "2cfdfcd6fe65d12df23b28b9db9e47df",
       "output": "../docs/pag/bienal_2024/index.html"
     },
     "./datos/paginas/2026_equipo_curatorial.yml": {
-      "hash": "802386d7e3d0a8441f1d8110ad14a72d",
+      "hash": "a391422991317196021fe5923ef225cf",
       "output": "../docs/pag/equipo_curatorial_2026/index.html"
     },
     "./datos/paginas/videos.yml": {
-      "hash": "8a03d4a1f8fa9cb1ac24fe7a425b5099",
+      "hash": "d16e9df7082cdae4a02b9843e5d718b4",
       "output": "../docs/pag/videos/index.html"
     },
     "./datos/paginas/2024_exhibicion_10_incitaciones_para_ver.yml": {
-      "hash": "c811c76443210fe0b62c3a3c4d41b01b",
+      "hash": "8c17f7555d644bfb79480addd0e3d02a",
       "output": "../docs/pag/exhibicion_incitaciones_para_ver/index.html"
     },
     "./datos/paginas/2026_tc_escrituras_ancestrales.yml": {
-      "hash": "5da9e85f34bf2224ee7f7435ce682208",
+      "hash": "17ca5fb4fba759d3164414867179e6a5",
       "output": "../docs/pag/escrituras_ancestrales_2026/index.html"
     },
     "./datos/permanente/hoteldadabase_web.yml": {
-      "hash": "9eb810a19355863e52dacccca12a3f5d",
+      "hash": "7fa8a4d772870e847ffdf85c64d5f5de",
       "output": "../docs//perm/hoteldadabase/index.html"
     },
     "./datos/permanente/vigo2_texto_en_espanol.yml": {
-      "hash": "b2d0b38ce6a22e62f0afaf80aedf14e9",
+      "hash": "7aa2205aa5e952871db02ed6f3590c2b",
       "output": "../docs//perm/vigo2_esp/index.html"
     },
     "./datos/obras/2026-meitin-la_vocacion_del_lugar.yml": {
-      "hash": "8423a3eb6d228741f74f845ee4eb83d0",
+      "hash": "e071510cc99f1e8bdbe49eded08c1672",
       "output": "../docs/obr/2026-meitin-la_vocacion_del_lugar/index.html"
     },
     "./datos/obras/2024-zuniga-monitron2020.yml": {
-      "hash": "2cd13cf046ff64cbc2b8e34ebd94b54f",
+      "hash": "41753c9b0aca7a22045538bd90856c76",
       "output": "../docs/obr/2024-zuniga-monitron2020/index.html"
     },
     "./datos/obras/2026-montenegro_ulisses-pousavam_em_nuvens_ralas.yml": {
-      "hash": "a702adb4209f95afd05de4843742caee",
+      "hash": "55fd023be98ef5f7deb6a1b328923890",
       "output": "../docs/obr/2026-montenegro_ulisses-pousavam_em_nuvens_ralas/index.html"
     },
     "./datos/obras/2026-paesani-quimeras_por_defecto.yml": {
-      "hash": "0fdaede28e61c9c4b138c9cf3ff170ec",
+      "hash": "45bb55214f1bc4d01c8bc81bd1ff4750",
       "output": "../docs/obr/2026-paesani-quimeras_por_defecto/index.html"
     },
     "./datos/obras/2026-dardot-ir_y_volver.yml": {
-      "hash": "19bfba370fe2751c445dd9f2d2292a3d",
+      "hash": "703fcee8ddfdf3c3a8a4e064e8621804",
       "output": "../docs/obr/2026-dardot-ir_y_volver/index.html"
     },
     "./datos/obras/2026-fatmi-the_white_matter.yml": {
-      "hash": "07075fdc0c7b0124433ab5adeaac428e",
+      "hash": "e162d820a5d3140853363fe02c966452",
       "output": "../docs/obr/2026-fatmi-the_white_matter/index.html"
     },
     "./datos/obras/2026-bericat-1_minute_autohypnosis.yml": {
-      "hash": "6b2b728b1f3d353b44bb587a37a68b3a",
+      "hash": "f43da2af3bf79a437279bd05329d3c1e",
       "output": "../docs/obr/2026-bericat-1_minute_autohypnosis/index.html"
     },
     "./datos/obras/2026-sarobe-ese_arbol_sostuvo_el_cielo.yml": {
-      "hash": "ddcebf85a891bd9ace96e6d323333ac8",
+      "hash": "3a9d698cc5bfa67e4bc297f510bc3a7f",
       "output": "../docs/obr/2026-sarobe-ese_arbol_sostuvo_el_cielo/index.html"
     },
     "./datos/obras/2026-ivanchevich_forkda_sin_titulo.yml": {
-      "hash": "9eb35e8c58096529d53b55abb29c2255",
+      "hash": "706ce7a0e34533637741ba89130b0303",
       "output": "../docs/obr/2026-ivanchevich_forkda_sin_titulo/index.html"
     },
     "./datos/obras/2026-torviso-entre_polvo_y_luz.yml": {
-      "hash": "a27f719323861f4174b4ae23e8f8d115",
+      "hash": "29321737d0937cb6c15ce1d7ea0c7b49",
       "output": "../docs/obr/2026-torviso-entre_polvo_y_luz/index.html"
     },
     "./datos/obras/2026-montiel-la_opacidad_de_los_limites.yml": {
-      "hash": "4ee468c7f02df3134b415bc626cb3764",
+      "hash": "4407029851b31cdd1145b7e41a8f0e9f",
       "output": "../docs/obr/2026-montiel-la_opacidad_de_los_limites/index.html"
     },
     "./datos/obras/2026-pintos-ciudad_de_pajaros_perdidos_y_seres_sin_recuerdos.yml": {
-      "hash": "839ed46785c73c8f3b139f7c5c0e4338",
+      "hash": "cf1b52ee8295b1b61ccba1ace3e4d3e1",
       "output": "../docs/obr/2026-pintos-ciudad_de_pajaros_perdidos_y_seres_sin_recuerdos/index.html"
     },
     "./datos/obras/2026-caro-recolector.yml": {
-      "hash": "07f2c06290664756a098bf3e1715715d",
+      "hash": "7098ca0d04bdb1c0c314055a103d130c",
       "output": "../docs/obr/2026-caro-recolector/index.html"
     },
     "./datos/obras/2026-merino-la_voz_de_lorca.yml": {
-      "hash": "6b9ce4f0f86bf30866e75f46ea3827d5",
+      "hash": "056ab08665ec4d4ab84831edd434b787",
       "output": "../docs/obr/2026-merino-la_voz_de_lorca/index.html"
     },
     "./datos/obras/2026-zegna-caminata.yml": {
-      "hash": "479af3d6a0e447b4dc7fe350d3677f5b",
+      "hash": "97e05c9395cf951903f39a78b7f2b50b",
       "output": "../docs/obr/2026-zegna-caminata/index.html"
     },
     "./datos/obras/2026-la_porfia-la_porfia_de_caminar.yml": {
-      "hash": "5a133bc3e197b5c4564da96fdd70fe4f",
+      "hash": "e47214a793107293f6110870c75ad389",
       "output": "../docs/obr/2026-la_porfia-la_porfia_de_caminar/index.html"
     },
     "./datos/obras/2026-bratfisch-searching_for_liza.yml": {
-      "hash": "5c2e0acd8ab289cc2179c1e50680e1b4",
+      "hash": "9bc6290ed74c273ffe1431728d0473d4",
       "output": "../docs/obr/2026-bratfisch-searching_for_liza/index.html"
     },
     "./datos/obras/2024-papi-pieldigital.yml": {
-      "hash": "54034f6bc9d672cae7e0d8789c72857c",
+      "hash": "6c05986208a61d24fffec055eb1c8597",
       "output": "../docs/obr/2024-papi-pieldigital/index.html"
     },
     "./datos/obras/2026-radakovic-over_liberty.yml": {
-      "hash": "36685049e901df87a99be50452d1da05",
+      "hash": "b1dcaba3722275f2eb8c7eace228b789",
       "output": "../docs/obr/2026-radakovic-over_liberty/index.html"
     },
     "./datos/obras/2026-sierra-the_maelstrom.yml": {
-      "hash": "be44a0b1a081591acd01d7ce5e80dd52",
+      "hash": "2c45404f72e82a35b32501ab2ecb0141",
       "output": "../docs/obr/2026-sierra-the_maelstrom/index.html"
     },
     "./datos/obras/2024-chokair-scrappy.yml": {
-      "hash": "cbc489823732b7ce93896beb37bd7862",
+      "hash": "7c53c41f6ae7b4399a30c2ad6925755e",
       "output": "../docs/obr/2024-chokair-scrappy/index.html"
     },
     "./datos/obras/2026-mancioli-latente.yml": {
-      "hash": "bd2bb1d0acb7c4bd489d65b276b51baf",
+      "hash": "4ddaa4cfde32e9611475fb56dae2e6ed",
       "output": "../docs/obr/2026-mancioli-latente/index.html"
     },
     "./datos/obras/2024-mata-pronombres.yml": {
-      "hash": "3af3122dab10f0c65bdc50668639b5d8",
+      "hash": "3bd299aab30395f1a1caead0d6d5d587",
       "output": "../docs/obr/2024-mata-pronombres/index.html"
     },
     "./datos/obras/2024-mugica-sonie.yml": {
-      "hash": "2fb99722789e35a02f7681600935c9ba",
+      "hash": "629ea4c5cd5fad0acd7b46ab34a55ab4",
       "output": "../docs/obr/2024-mugica-sonie/index.html"
     },
     "./datos/obras/2026-pereda-un_hilo_para_escalar_otros_mundos.yml": {
-      "hash": "e853fac684f5620ce930596fb5050cd6",
+      "hash": "54fc26e62dd649e4e9d3048739de1167",
       "output": "../docs/obr/2026-pereda-un_hilo_para_escalar_otros_mundos/index.html"
     },
     "./datos/obras/2026-rivas-ejercicio_individual_1.yml": {
-      "hash": "5b0e5b6ae5f8658f8af15e0204456e23",
+      "hash": "76c92186fe1d8c2f504f193e16ffa4c8",
       "output": "../docs/obr/2026-rivas-ejercicio_individual_1/index.html"
     },
     "./datos/obras/2026-mesz_tedesco_zegna-vitriol.yml": {
-      "hash": "8f66d15ad6938d663499e228b6c8d158",
+      "hash": "a805e9267d4840b863312c98f3524387",
       "output": "../docs/obr/2026-mesz_tedesco_zegna-vitriol/index.html"
     },
     "./datos/obras/2026-grippo-energia.yml": {
-      "hash": "f07d7bb692292dea2193bc9012994088",
+      "hash": "8c12cada31ade3d6ffc6d3e5df92027f",
       "output": "../docs/obr/2026-grippo-energia/index.html"
     },
     "./datos/obras/2026-vaara-grounding.yml": {
-      "hash": "d5a7f439323f12169e3f3d8b59a7f0be",
+      "hash": "adc6296bee8a3006edab58c3a77795af",
       "output": "../docs/obr/2026-vaara-grounding/index.html"
     },
     "./datos/obras/2026-ciullini_le_forbici_di_manitu-shadow_cones.yml": {
-      "hash": "8425f1622d5bd329da2f1671d6f7982c",
+      "hash": "52512cb4e8a91b49bcc5b35e1845b477",
       "output": "../docs/obr/2026-ciullini_le_forbici_di_manitu-shadow_cones/index.html"
     },
     "./datos/obras/2026-fatmi-archi_sickness.yml": {
-      "hash": "1cd94e5a77a203ad426127b253aaba09",
+      "hash": "57ac08762d48b269d9389d2f08a662f4",
       "output": "../docs/obr/2026-fatmi-archi_sickness/index.html"
     },
     "./datos/obras/cs-pb1ma.yml": {
-      "hash": "83f8200370447536dfd018874d70fdac",
+      "hash": "5611ea978ce88efa47b9b040eb4b99e3",
       "output": "../docs/obr/cs-pb1ma/index.html"
     },
     "./datos/obras/2026-nazer-entremundos.yml": {
-      "hash": "4eb07f0a536fa8bd6269633532926593",
+      "hash": "f36e659cd85d6294c9bdeebf0319ffe9",
       "output": "../docs/obr/2026-nazer-entremundos/index.html"
     },
     "./datos/obras/2026-sandoval-piedra.yml": {
-      "hash": "d1069fb52c2f34ac798621190ce3b5f3",
+      "hash": "bc7a5c0f811c51ac6bf6feff4d0d4921",
       "output": "../docs/obr/2026-sandoval-piedra/index.html"
     },
     "./datos/obras/2026-argentieri-serie_insurgencias.yml": {
-      "hash": "518241920142d96caf0b17f3fc97d6b2",
+      "hash": "e5859c4651f534886cbc14917e4ec093",
       "output": "../docs/obr/2026-argentieri-serie_insurgencias/index.html"
     }
   },
   "templates": "f4ffc2ada2fb81f36db386b2d9e58c94",
-  "globals": "cc5ef58244855702294ec6f873445fa0",
+  "globals": "785c4a556a82052b9727ebfabcb3e3c2",
   "outputs": [
     "../docs/per/montenegro_ana__e/index.html",
     "../docs/per/macheratti_carlos_alberto__e/index.html",
@@ -1454,7 +1450,6 @@
     "../docs/per/gross_stephan/index.html",
     "../docs/per/argentieri_hebe/index.html",
     "../docs/per/fontana_giovanni/index.html",
-    "../docs/per/cantera_ana_laura/index.html",
     "../docs/per/hoehfeld_pia/index.html",
     "../docs/per/borao_emmanuel/index.html",
     "../docs/per/forkda/index.html",
@@ -1695,6 +1690,6 @@
     "../docs/obr/2026-sandoval-piedra/index.html",
     "../docs/obr/2026-argentieri-serie_insurgencias/index.html"
   ],
-  "cfg_js_hash": "8e8822bb82e9ac8c4e8ed15d9704fdac",
-  "rec_js_hash": "0aad4811dd9dcad61ce83e97dd513a36"
+  "cfg_js_hash": "bf55776d0740dc9e1f01cdab0258c5ec",
+  "rec_js_hash": "32eb9a8f1fb26b2e4c76ae4170525c82"
 }
